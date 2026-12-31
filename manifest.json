@@ -1,6 +1,13 @@
 {
   "release": null,
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "code-frame-smoother-workflow-20261231",
+      "title": "Arvo Frame × Arvo Code｜让创作更顺畅",
+      "body": "从第一个灵感，到最后一帧画面，创作不必被工具的边界打断。\n\nArvo Frame 与 Arvo Code 的联动控制链路完成新一轮优化。项目定位更清晰，指令与操作反馈更连贯，时间线检查、连续调整和批量编辑也更顺手。遇到状态变化或操作失败时，可以根据实际工程状态继续处理，减少反复确认和重来。\n\n让每一个想法自由延伸，让复杂的执行更轻松。无论你从代码开始，还是从一段画面开始，都可以把创作的决定权留给自己。\n\n联动优化已完成开发验证，完整体验将在支持联动的 Arvo Frame 版本中开放。",
+      "publishedAtMs": 1798713405050
+    }
+  ],
   "schemaVersion": 1,
   "activities": []
 }
