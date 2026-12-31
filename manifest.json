@@ -1,11 +1,23 @@
 {
-  "release": null,
+  "release": {
+    "version": "0.6.10",
+    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.10",
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.10/Arvo-Frame-0.6.10-x64-setup.exe",
+    "sha256": "2785ff956752fdf227e132ffbc6c35e69eba06a7fc9c2fb5f9916178c5a509eb",
+    "notes": "- 修复公告动态、活动和版本更新的自动检测，不依赖登录或社区状态；网络异常时保留最近一次有效内容。\n- 优化 Arvo Code 联动：精准工程定位、时间线检查与批量编辑、冲突恢复，以及会话范围内的连续操作。"
+  },
   "announcements": [
     {
       "id": "code-frame-smoother-workflow-20261231",
       "title": "Arvo Frame × Arvo Code｜让创作更顺畅",
       "body": "从第一个灵感，到最后一帧画面，创作不必被工具的边界打断。\n\nArvo Frame 与 Arvo Code 的联动控制链路完成新一轮优化。项目定位更清晰，指令与操作反馈更连贯，时间线检查、连续调整和批量编辑也更顺手。遇到状态变化或操作失败时，可以根据实际工程状态继续处理，减少反复确认和重来。\n\n让每一个想法自由延伸，让复杂的执行更轻松。无论你从代码开始，还是从一段画面开始，都可以把创作的决定权留给自己。\n\n联动优化已完成开发验证，完整体验将在支持联动的 Arvo Frame 版本中开放。",
       "publishedAtMs": 1798713405050
+    },
+    {
+      "id": "update-0.6.10-publication-and-code",
+      "title": "Arvo Frame 0.6.10｜自动检测动态与联动优化",
+      "body": "- 修复公告动态、活动和版本更新的自动检测，不依赖登录或社区状态；网络异常时保留最近一次有效内容。\n- 优化 Arvo Code 联动：精准工程定位、时间线检查与批量编辑、冲突恢复，以及会话范围内的连续操作。",
+      "publishedAtMs": 1798718381242
     }
   ],
   "schemaVersion": 1,
