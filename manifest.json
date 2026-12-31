@@ -1,10 +1,10 @@
 {
   "release": {
-    "version": "0.6.11",
-    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.11",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.11/Arvo-Frame-0.6.11-x64-setup.exe",
-    "sha256": "4fe3dfac29122c6e2a5aad234231e3c3c6b25ad2abe985f1ff716287291cd716",
-    "notes": "修复通知分类：产品动态归入「动态」，版本更新归入「更新」，「全部」同时展示两类。"
+    "version": "0.6.12",
+    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.12",
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.12/Arvo-Frame-0.6.12-x64-setup.exe",
+    "sha256": "b093186424194cf4bfeb36a8a7ffa0e5a4d7f79f5399ca212d0f1261a0d0b16d",
+    "notes": "- 支持应用内直接下载更新，不再跳转浏览器，实时显示下载进度。\n- 安装包 SHA-256 与版本校验完成后，确认安装并重启，失败时保留回退方案。\n- 移除下载按钮悬停提示；启动时和每30分钟自动检测版本。"
   },
   "announcements": [
     {
@@ -24,6 +24,12 @@
       "title": "Arvo Frame 0.6.11｜修复动态与更新分类",
       "body": "修复通知分类：产品动态归入「动态」，版本更新归入「更新」，「全部」同时展示两类。",
       "publishedAtMs": 1798720198166
+    },
+    {
+      "id": "update-0.6.12-inapp-update",
+      "title": "Arvo Frame 0.6.12｜应用内更新",
+      "body": "- 支持应用内直接下载更新，不再跳转浏览器，实时显示下载进度。\n- 安装包 SHA-256 与版本校验完成后，确认安装并重启，失败时保留回退方案。\n- 移除下载按钮悬停提示；启动时和每30分钟自动检测版本。",
+      "publishedAtMs": 1798724813220
     }
   ],
   "schemaVersion": 1,
