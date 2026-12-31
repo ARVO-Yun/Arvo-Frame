@@ -1,10 +1,10 @@
 {
   "release": {
-    "version": "0.6.10",
-    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.10",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.10/Arvo-Frame-0.6.10-x64-setup.exe",
-    "sha256": "2785ff956752fdf227e132ffbc6c35e69eba06a7fc9c2fb5f9916178c5a509eb",
-    "notes": "- 修复公告动态、活动和版本更新的自动检测，不依赖登录或社区状态；网络异常时保留最近一次有效内容。\n- 优化 Arvo Code 联动：精准工程定位、时间线检查与批量编辑、冲突恢复，以及会话范围内的连续操作。"
+    "version": "0.6.11",
+    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.11",
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.11/Arvo-Frame-0.6.11-x64-setup.exe",
+    "sha256": "4fe3dfac29122c6e2a5aad234231e3c3c6b25ad2abe985f1ff716287291cd716",
+    "notes": "修复通知分类：产品动态归入「动态」，版本更新归入「更新」，「全部」同时展示两类。"
   },
   "announcements": [
     {
@@ -18,6 +18,12 @@
       "title": "Arvo Frame 0.6.10｜自动检测动态与联动优化",
       "body": "- 修复公告动态、活动和版本更新的自动检测，不依赖登录或社区状态；网络异常时保留最近一次有效内容。\n- 优化 Arvo Code 联动：精准工程定位、时间线检查与批量编辑、冲突恢复，以及会话范围内的连续操作。",
       "publishedAtMs": 1798718381242
+    },
+    {
+      "id": "update-0.6.11-notification-tabs",
+      "title": "Arvo Frame 0.6.11｜修复动态与更新分类",
+      "body": "修复通知分类：产品动态归入「动态」，版本更新归入「更新」，「全部」同时展示两类。",
+      "publishedAtMs": 1798720198166
     }
   ],
   "schemaVersion": 1,
