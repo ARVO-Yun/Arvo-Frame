@@ -1,10 +1,10 @@
 {
   "release": {
-    "version": "0.6.12",
-    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.12",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.12/Arvo-Frame-0.6.12-x64-setup.exe",
-    "sha256": "b093186424194cf4bfeb36a8a7ffa0e5a4d7f79f5399ca212d0f1261a0d0b16d",
-    "notes": "- 支持应用内直接下载更新，不再跳转浏览器，实时显示下载进度。\n- 安装包 SHA-256 与版本校验完成后，确认安装并重启，失败时保留回退方案。\n- 移除下载按钮悬停提示；启动时和每30分钟自动检测版本。"
+    "version": "0.6.13",
+    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.13",
+    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.13/Arvo-Frame-0.6.13-x64-setup.exe",
+    "sha256": "01e06130034e6a3da1eee094a235589c4b2197e4566a4a22295aad4d29d08fd6",
+    "notes": "修复长时间运行的 Agent 任务在超过 15 分钟后被误判失败的问题；任务完成、取消与继续恢复保持真实状态同步。"
   },
   "announcements": [
     {
@@ -30,6 +30,12 @@
       "title": "Arvo Frame 0.6.12｜应用内更新",
       "body": "- 支持应用内直接下载更新，不再跳转浏览器，实时显示下载进度。\n- 安装包 SHA-256 与版本校验完成后，确认安装并重启，失败时保留回退方案。\n- 移除下载按钮悬停提示；启动时和每30分钟自动检测版本。",
       "publishedAtMs": 1798724813220
+    },
+    {
+      "id": "update-0.6.13-long-agent-task-recovery",
+      "title": "Arvo Frame 0.6.13｜长任务状态与恢复修复",
+      "body": "修复长时间运行的 Agent 任务在超过 15 分钟后被误判失败的问题；任务完成、取消与继续恢复保持真实状态同步。",
+      "publishedAtMs": 1798738906690
     }
   ],
   "schemaVersion": 1,
