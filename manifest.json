@@ -1,43 +1,51 @@
 {
-  "release": {
-    "version": "0.6.13",
-    "releaseUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.13",
-    "installerUrl": "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.13/Arvo-Frame-0.6.13-x64-setup.exe",
-    "sha256": "01e06130034e6a3da1eee094a235589c4b2197e4566a4a22295aad4d29d08fd6",
-    "notes": "修复长时间运行的 Agent 任务在超过 15 分钟后被误判失败的问题；任务完成、取消与继续恢复保持真实状态同步。"
-  },
-  "announcements": [
-    {
-      "id": "code-frame-smoother-workflow-20261231",
-      "title": "Arvo Frame × Arvo Code｜让创作更顺畅",
-      "body": "从第一个灵感，到最后一帧画面，创作不必被工具的边界打断。\n\nArvo Frame 与 Arvo Code 的联动控制链路完成新一轮优化。项目定位更清晰，指令与操作反馈更连贯，时间线检查、连续调整和批量编辑也更顺手。遇到状态变化或操作失败时，可以根据实际工程状态继续处理，减少反复确认和重来。\n\n让每一个想法自由延伸，让复杂的执行更轻松。无论你从代码开始，还是从一段画面开始，都可以把创作的决定权留给自己。\n\n联动优化已完成开发验证，完整体验将在支持联动的 Arvo Frame 版本中开放。",
-      "publishedAtMs": 1798713405050
-    },
-    {
-      "id": "update-0.6.10-publication-and-code",
-      "title": "Arvo Frame 0.6.10｜自动检测动态与联动优化",
-      "body": "- 修复公告动态、活动和版本更新的自动检测，不依赖登录或社区状态；网络异常时保留最近一次有效内容。\n- 优化 Arvo Code 联动：精准工程定位、时间线检查与批量编辑、冲突恢复，以及会话范围内的连续操作。",
-      "publishedAtMs": 1798718381242
-    },
-    {
-      "id": "update-0.6.11-notification-tabs",
-      "title": "Arvo Frame 0.6.11｜修复动态与更新分类",
-      "body": "修复通知分类：产品动态归入「动态」，版本更新归入「更新」，「全部」同时展示两类。",
-      "publishedAtMs": 1798720198166
-    },
-    {
-      "id": "update-0.6.12-inapp-update",
-      "title": "Arvo Frame 0.6.12｜应用内更新",
-      "body": "- 支持应用内直接下载更新，不再跳转浏览器，实时显示下载进度。\n- 安装包 SHA-256 与版本校验完成后，确认安装并重启，失败时保留回退方案。\n- 移除下载按钮悬停提示；启动时和每30分钟自动检测版本。",
-      "publishedAtMs": 1798724813220
-    },
-    {
-      "id": "update-0.6.13-long-agent-task-recovery",
-      "title": "Arvo Frame 0.6.13｜长任务状态与恢复修复",
-      "body": "修复长时间运行的 Agent 任务在超过 15 分钟后被误判失败的问题；任务完成、取消与继续恢复保持真实状态同步。",
-      "publishedAtMs": 1798738906690
-    }
-  ],
-  "schemaVersion": 1,
-  "activities": []
+    "release":  {
+                    "version":  "0.6.14",
+                    "releaseUrl":  "https://github.com/ARVO-Yun/Arvo-Frame/releases/tag/v0.6.14",
+                    "installerUrl":  "https://github.com/ARVO-Yun/Arvo-Frame/releases/download/v0.6.14/Arvo-Frame-0.6.14-x64-setup.exe",
+                    "sha256":  "f25a53eb2b8ce633e143268f1a5201fa086c919fe7dbb5c368b9179fb27ccb69",
+                    "notes":  "- 示例视频从独立资源仓库直接播放，工程点击「做同款」时按需下载并缓存，不增加安装包体积。\n- 修复 Windows 更新校验命令不可用及安装目录短暂占用导致更新失败的问题。"
+                },
+    "announcements":  [
+                          {
+                              "id":  "code-frame-smoother-workflow-20261231",
+                              "title":  "Arvo Frame × Arvo Code｜让创作更顺畅",
+                              "body":  "从第一个灵感，到最后一帧画面，创作不必被工具的边界打断。\n\nArvo Frame 与 Arvo Code 的联动控制链路完成新一轮优化。项目定位更清晰，指令与操作反馈更连贯，时间线检查、连续调整和批量编辑也更顺手。遇到状态变化或操作失败时，可以根据实际工程状态继续处理，减少反复确认和重来。\n\n让每一个想法自由延伸，让复杂的执行更轻松。无论你从代码开始，还是从一段画面开始，都可以把创作的决定权留给自己。\n\n联动优化已完成开发验证，完整体验将在支持联动的 Arvo Frame 版本中开放。",
+                              "publishedAtMs":  1798713405050
+                          },
+                          {
+                              "id":  "update-0.6.10-publication-and-code",
+                              "title":  "Arvo Frame 0.6.10｜自动检测动态与联动优化",
+                              "body":  "- 修复公告动态、活动和版本更新的自动检测，不依赖登录或社区状态；网络异常时保留最近一次有效内容。\n- 优化 Arvo Code 联动：精准工程定位、时间线检查与批量编辑、冲突恢复，以及会话范围内的连续操作。",
+                              "publishedAtMs":  1798718381242
+                          },
+                          {
+                              "id":  "update-0.6.11-notification-tabs",
+                              "title":  "Arvo Frame 0.6.11｜修复动态与更新分类",
+                              "body":  "修复通知分类：产品动态归入「动态」，版本更新归入「更新」，「全部」同时展示两类。",
+                              "publishedAtMs":  1798720198166
+                          },
+                          {
+                              "id":  "update-0.6.12-inapp-update",
+                              "title":  "Arvo Frame 0.6.12｜应用内更新",
+                              "body":  "- 支持应用内直接下载更新，不再跳转浏览器，实时显示下载进度。\n- 安装包 SHA-256 与版本校验完成后，确认安装并重启，失败时保留回退方案。\n- 移除下载按钮悬停提示；启动时和每30分钟自动检测版本。",
+                              "publishedAtMs":  1798724813220
+                          },
+                          {
+                              "id":  "update-0.6.13-long-agent-task-recovery",
+                              "title":  "Arvo Frame 0.6.13｜长任务状态与恢复修复",
+                              "body":  "修复长时间运行的 Agent 任务在超过 15 分钟后被误判失败的问题；任务完成、取消与继续恢复保持真实状态同步。",
+                              "publishedAtMs":  1798738906690
+                          },
+                          {
+                              "id":  "update-0.6.14-repository-examples-and-update-fix",
+                              "title":  "Arvo Frame 0.6.14｜示例资源按需下载与更新修复",
+                              "body":  "- 示例视频从独立资源仓库直接播放，工程点击「做同款」时按需下载并缓存，不增加安装包体积。\n- 修复 Windows 更新校验命令不可用及安装目录短暂占用导致更新失败的问题。",
+                              "publishedAtMs":  1798787865623
+                          }
+                      ],
+    "schemaVersion":  1,
+    "activities":  [
+
+                   ]
 }
